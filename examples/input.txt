@@ -1,0 +1,15 @@
+Add A 240 90
+Add B 180 65
+Add C 260 100
+Add D 275 55
+Search first 250 80 4
+TotalPrice 250 80
+Update A 220
+Buy first 0
+Buy first 1
+Remove D
+Count
+Close first
+Search second 250 80 1
+Buy second 0
+Count

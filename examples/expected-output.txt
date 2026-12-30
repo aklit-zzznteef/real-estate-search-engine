@@ -1,0 +1,18 @@
+House A Added Successfully
+House B Added Successfully
+House C Added Successfully
+House D Added Successfully
+A 240 90 P1
+B 180 65 P2
+C 260 100 P3
+D 275 55 P4
+TotalPrice is 240
+House A Updated Successfully
+ERROR
+House B Sold
+House D Removed Successfully
+Count : 2
+Search first Closed
+A 220 90 P1
+House A Sold
+Count : 1
